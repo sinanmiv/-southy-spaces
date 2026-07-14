@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import { Phone, MessageSquare, MapPin } from 'lucide-react'
+import { Phone, MessageSquare, MapPin, Instagram, Youtube } from 'lucide-react'
 
 export const Footer = () => {
   return (
@@ -18,6 +18,26 @@ export const Footer = () => {
           <p className="text-xs text-gray-400 font-light">
             Luxury Real Estate, Simplified.
           </p>
+          <div className="flex items-center gap-4 mt-6">
+            <a
+              href="https://www.instagram.com/southy_kerala_?igsh=MTBvbHQ0bmF2NjUydw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-300 hover:text-gold transition-colors"
+              aria-label="Instagram"
+            >
+              <Instagram className="w-5 h-5" />
+            </a>
+            <a
+              href="https://www.youtube.com/@SouthyKerala"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-300 hover:text-gold transition-colors"
+              aria-label="YouTube"
+            >
+              <Youtube className="w-5 h-5" />
+            </a>
+          </div>
         </div>
 
         {/* Column 2: Quick Links */}
@@ -60,14 +80,14 @@ export const Footer = () => {
             </li>
             <li className="flex items-center gap-3">
               <Phone className="w-4 h-4 text-gold" />
-              <a href="tel:+919400000000" className="hover:text-gold transition-colors">
-                +91 94000 00000
+              <a href="tel:+918848470994" className="hover:text-gold transition-colors">
+                +91 88484 70994
               </a>
             </li>
             <li className="flex items-center gap-3">
               <MessageSquare className="w-4 h-4 text-gold" />
               <a
-                href="https://wa.me/919400000000"
+                href="https://wa.me/918848470994"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-gold transition-colors"

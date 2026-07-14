@@ -303,7 +303,7 @@ export const PropertyDetail = () => {
               <div className="flex flex-col gap-3.5 mb-6">
                 {/* WhatsApp */}
                 <a
-                  href={`https://wa.me/919400000000?text=${waText}`}
+                  href={`https://wa.me/918848470994?text=${waText}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full bg-[#25D366] hover:bg-[#20ba59] text-white rounded-xl py-3 flex items-center justify-center gap-2 font-semibold shadow-xs transition-all duration-300 hover:scale-[1.01]"
@@ -314,7 +314,7 @@ export const PropertyDetail = () => {
 
                 {/* Call */}
                 <a
-                  href="tel:+919400000000"
+                  href="tel:+918848470994"
                   className="w-full border border-green-deep text-green-deep hover:bg-green-deep hover:text-white rounded-xl py-3 flex items-center justify-center gap-2 font-semibold transition-all duration-300 hover:scale-[1.01]"
                 >
                   <Phone className="w-4 h-4" />

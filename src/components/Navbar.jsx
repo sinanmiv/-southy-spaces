@@ -60,7 +60,7 @@ export const Navbar = () => {
             Listings
           </Link>
           <a
-            href="https://wa.me/919400000000?text=Hi%2C%20I%27m%20inquiring%20about%20properties%20via%20Southy%20Spaces."
+            href="https://wa.me/918848470994?text=Hi%2C%20I%27m%20inquiring%20about%20properties%20via%20Southy%20Spaces."
             target="_blank"
             rel="noopener noreferrer"
             className={`transition-colors ${linkColorClass} flex items-center gap-1.5`}
@@ -100,7 +100,7 @@ export const Navbar = () => {
               Listings
             </Link>
             <a
-              href="https://wa.me/919400000000?text=Hi%2C%20I%27m%20inquiring%20about%20properties%20via%20Southy%20Spaces."
+              href="https://wa.me/918848470994?text=Hi%2C%20I%27m%20inquiring%20about%20properties%20via%20Southy%20Spaces."
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsOpen(false)}

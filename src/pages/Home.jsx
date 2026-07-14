@@ -249,7 +249,7 @@ export const Home = () => {
           <div className="mt-8 flex flex-col sm:flex-row items-center gap-4 w-full justify-center">
             {/* WhatsApp */}
             <a
-              href="https://wa.me/919400000000?text=Hi,%20I'm%20interested%20in%20properties%20in%20Trivandrum"
+              href="https://wa.me/918848470994?text=Hi,%20I'm%20interested%20in%20properties%20in%20Trivandrum"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto bg-[#25D366] hover:bg-[#20ba59] text-white rounded-xl px-8 py-3.5 flex items-center justify-center gap-2 font-semibold shadow-md transition-all duration-300 hover:scale-[1.02]"
@@ -260,7 +260,7 @@ export const Home = () => {
 
             {/* Call */}
             <a
-              href="tel:+919400000000"
+              href="tel:+918848470994"
               className="w-full sm:w-auto border border-white hover:bg-white hover:text-green-deep text-white rounded-xl px-8 py-3.5 flex items-center justify-center gap-2 font-semibold transition-all duration-300 hover:scale-[1.02]"
             >
               <Phone className="w-4 h-4" />
