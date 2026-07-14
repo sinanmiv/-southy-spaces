@@ -18,12 +18,12 @@ export const Footer = () => {
           <p className="text-xs text-gray-400 font-light">
             Luxury Real Estate, Simplified.
           </p>
-          <div className="flex items-center gap-4 mt-6">
+          <div className="flex items-center gap-3.5 mt-6">
             <a
               href="https://www.instagram.com/southy_kerala_?igsh=MTBvbHQ0bmF2NjUydw=="
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-300 hover:text-gold transition-colors"
+              className="bg-[#1A5C42] hover:bg-gold text-white hover:text-green-deep p-2.5 rounded-full transition-all duration-300 shadow-xs flex items-center justify-center shrink-0 border border-[#2E7D55]/30"
               aria-label="Instagram"
             >
               <Instagram className="w-5 h-5" />
@@ -32,7 +32,7 @@ export const Footer = () => {
               href="https://www.youtube.com/@SouthyKerala"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-300 hover:text-gold transition-colors"
+              className="bg-[#1A5C42] hover:bg-gold text-white hover:text-green-deep p-2.5 rounded-full transition-all duration-300 shadow-xs flex items-center justify-center shrink-0 border border-[#2E7D55]/30"
               aria-label="YouTube"
             >
               <Youtube className="w-5 h-5" />
