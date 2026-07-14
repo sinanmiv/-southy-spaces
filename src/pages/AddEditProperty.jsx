@@ -576,7 +576,7 @@ export const AddEditProperty = () => {
                       key={idx}
                       className="group relative aspect-[4/3] rounded-xl overflow-hidden bg-gray-100 border border-gray-200 shadow-xs"
                     >
-                      <img src={url} alt={`Preview ${idx + 1}`} className="w-full h-full object-cover" />
+                      <img src={url} alt={`Preview ${idx + 1}`} className="w-full h-full object-contain bg-gray-50" />
                       <button
                         type="button"
                         onClick={() => handleRemoveImage(idx)}
