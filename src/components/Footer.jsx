@@ -101,7 +101,20 @@ export const Footer = () => {
 
       {/* Bottom copyright */}
       <div className="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 font-light gap-4">
-        <p>© 2025 Southy Spaces. All rights reserved.</p>
+        <p className="text-center sm:text-left">
+          © 2025 Southy Spaces. All rights reserved.
+          <span className="block sm:inline sm:ml-2 text-gray-400">
+            | Created & maintained by{' '}
+            <a
+              href="https://vandr-space.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold hover:underline font-medium transition-all"
+            >
+              vandr.space
+            </a>
+          </span>
+        </p>
         <div className="flex gap-6">
           <Link to="/admin/login" className="hover:text-gold transition-colors">Admin Access</Link>
           <a href="#" className="hover:text-gold transition-colors">Privacy Policy</a>
